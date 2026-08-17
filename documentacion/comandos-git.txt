@@ -1,0 +1,11 @@
+git add .
+
+git commit -m "archivo actualizado"
+
+git push origin master
+
+--GIT FLOW----
+git flow init
+
+git flow feature start add_login
+git flow feature finish add_login
