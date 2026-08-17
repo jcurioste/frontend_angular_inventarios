@@ -7,5 +7,5 @@ git push origin master
 --GIT FLOW----
 git flow init
 
-git flow feature start add_login
-git flow feature finish add_login
+git flow feature start add_config
+git flow feature finish add_config

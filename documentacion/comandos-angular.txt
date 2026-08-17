@@ -1,0 +1,4 @@
+ng g environments
+
+para generar un modulo en angular
+ng g mo auth
